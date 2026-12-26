@@ -32,8 +32,8 @@ pipeline {
            sh 'echo "package application..."'
          }
 
-
+      }
 
    	}
 
-   }
+  }
